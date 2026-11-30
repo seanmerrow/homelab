@@ -1,4 +1,4 @@
-# OpenStack bug/RFE workflow
+# Red Hat bug/RFE workflow for partners
 
 ```mermaid
 flowchart TD
